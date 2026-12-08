@@ -76,7 +76,8 @@ export function computeWings(artworks: ArtworkItem[]): Wing[] {
     drawings.forEach((artwork, i) => {
       const side = i % 2 === 0 ? -1 : 1; // 좌측 벽(-z) 우선
       const x = spec.firstSlotX + Math.floor(i / 2) * spec.wallSpacing;
-      const z = side * (spec.corridorWidth / 2 + 0.05);
+      // 벽 내측 면(복도 쪽 면)에 정확히 맞춤 — 테가 벽 볼륨 속에 묻히지 않도록
+      const z = side * (spec.corridorWidth / 2);
       const localPos: [number, number, number] = [x, 2.1, z];
       slots.push({
         artwork,
