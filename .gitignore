@@ -1,0 +1,15 @@
+# 의존성 / 빌드 산출물
+node_modules/
+dist/
+
+# 원본 사진 보관소 (로컬 백업 전용, Git에 포함하지 않음)
+raw-artworks/
+
+# 민감 파일 커밋 방지
+.env
+.env.*
+*.local
+
+# OS / 에디터
+.DS_Store
+Thumbs.db

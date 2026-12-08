@@ -1,0 +1,33 @@
+{
+  "name": "zion-gallery",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "아이 작품 디지털 아카이빙 - 듀얼 뷰(3D 복셀 전시관 + 2D 스크롤 갤러리) 정적 웹 애플리케이션",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "add-artwork": "node scripts/add-artwork.mjs",
+    "rebuild-images": "node scripts/rebuild-images.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.3.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "three": "^0.180.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.0.2",
+    "sharp": "^0.34.4",
+    "tailwindcss": "^4.1.13",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.5"
+  }
+}

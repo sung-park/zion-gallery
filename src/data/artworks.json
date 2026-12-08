@@ -1,0 +1,70 @@
+[
+  {
+    "id": "age10-20261121-01",
+    "title": "불을 뿜는 숲속 드래곤",
+    "age": 10,
+    "createdDate": "2026-11-21",
+    "category": "drawing",
+    "imagePath": "/artworks/age-10/2026-11-21_artwork.webp",
+    "thumbPath": "/artworks/age-10/2026-11-21_artwork_thumb.webp",
+    "aspectRatio": 1.333,
+    "kidNote": "날개 그릴 때 제일 오래 걸렸어요",
+    "parentNote": "미술학원 겨울 특강 첫 작품",
+    "featured": true
+  },
+  {
+    "id": "age10-20261201-01",
+    "title": "우주 정거장",
+    "age": 10,
+    "createdDate": "2026-12-01",
+    "category": "drawing",
+    "imagePath": "/artworks/age-10/2026-12-01_artwork.webp",
+    "thumbPath": "/artworks/age-10/2026-12-01_artwork_thumb.webp",
+    "aspectRatio": 0.727,
+    "kidNote": "로켓 이륙 장면 그리는데 밤새 걸렸어요"
+  },
+  {
+    "id": "age10-20261005-01",
+    "title": "진흙 항아리",
+    "age": 10,
+    "createdDate": "2026-10-05",
+    "category": "clay",
+    "imagePath": "/artworks/age-10/2026-10-05_artwork.webp",
+    "thumbPath": "/artworks/age-10/2026-10-05_artwork_thumb.webp",
+    "aspectRatio": 1,
+    "kidNote": "손으로 빚어서 구워왔어요"
+  },
+  {
+    "id": "age10-20261102-01",
+    "title": "우리 집 앞 벚꽃길",
+    "age": 10,
+    "createdDate": "2026-11-02",
+    "category": "drawing",
+    "imagePath": "/artworks/age-10/2026-11-02_artwork.webp",
+    "thumbPath": "/artworks/age-10/2026-11-02_artwork_thumb.webp",
+    "aspectRatio": 1.333,
+    "kidNote": "분홍색을 여러 번 칠했어요"
+  },
+  {
+    "id": "age11-20261203-01",
+    "title": "종이로 만든 성",
+    "age": 11,
+    "createdDate": "2026-12-03",
+    "category": "craft",
+    "imagePath": "/artworks/age-11/2026-12-03_artwork.webp",
+    "thumbPath": "/artworks/age-11/2026-12-03_artwork_thumb.webp",
+    "aspectRatio": 0.727,
+    "kidNote": "탑이 무너지지 않게 테이프를 많이 붙였어요"
+  },
+  {
+    "id": "age11-20261206-01",
+    "title": "마인크래프트 성",
+    "age": 11,
+    "createdDate": "2026-12-06",
+    "category": "digital",
+    "imagePath": "/artworks/age-11/2026-12-06_artwork.webp",
+    "thumbPath": "/artworks/age-11/2026-12-06_artwork_thumb.webp",
+    "aspectRatio": 1.333,
+    "kidNote": "태블릿으로 그렸어요"
+  }
+]
